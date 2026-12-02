@@ -1,0 +1,422 @@
+*{ margin: 0;
+    padding: 0;
+}
+
+
+body{
+    max-width: 1280px;
+    background-color: #FFF8F5;
+    margin: 0 auto;
+
+  
+  font-family: "Hind Siliguri", sans-serif;
+  /* font-weight: 300; */
+  font-style: normal;
+}
+
+ /* share width */
+/* width 1100  */
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* button repet korar jonno  */
+.btn{
+    background-color:#FD6E0A ;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 22px;
+    color: white;
+   
+}
+
+/* color use class  */
+
+.orange{
+
+    color: #FD6E0A;
+
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid black; */
+    align-items: center;
+    border-bottom: 1px solid #FFE5D9;
+    padding: 18px 0 ;
+
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.fa-mug-hot {
+    color: #FD6E0A;
+
+    font-size: 30px;
+}
+
+.menu{
+    display: flex;
+    gap: 18px;
+     align-items: center;
+     
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+       
+}
+
+
+/* head banner */
+
+.banner{ display: flex;
+   padding-top: 70px;
+   
+
+}
+
+.banner-contain{
+    width: 50%;
+
+}
+
+.banner-hero{
+    width: 50%;
+
+}
+
+.banner-contain small{
+    font-size: 18px;
+    line-height: 29 0;
+    font-weight: bold;
+ 
+}
+
+.banner-contain h2 {
+    font-size: 51px;
+    line-height: 62.5 0 ;
+}
+
+.banner-contain p {
+    font-size: 17px;
+    line-height: 31 0;
+    color: #666666;
+    margin-bottom: 11px;
+}
+
+/* out line button use */
+
+.outline-btn {
+
+   background-color: white;
+    border: 2px solid #FD6E0A;
+    border-radius: 6px;
+    padding: 8px 25px;
+    color: #FD6E0A;
+    font-size: 16px;
+}
+
+.bannar-button{
+     padding-top: 17px;
+     gap: 16px;
+     letter-spacing: 16px;
+}
+
+.head-container{
+   background: url(.//images/mistimukh-vertical.png) ,url(.//images/header_bg.png);
+   /* box-sizing: border-box; */
+   background-position: left center , right bottom ;
+   background-repeat: no-repeat;
+   /* display: flex; */
+   background-size: 100px, 810px;
+   min-height: 100;
+   gap: 40px;
+   border-bottom: 1px solid #FFE5D9;
+   margin-bottom: 59px;
+
+  
+}
+
+.banner-hero{
+
+    background-size: 485px , 485px;
+    align-items: center;
+}
+
+
+
+/* main body  */
+
+.head-contain p{
+
+    font-size: 16px;
+    /* line-height: 25; */
+    font-weight: bold;
+   text-align: center;
+   margin-bottom: 7px;
+}
+
+.head-contain h3{
+    font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom:10px ;
+    margin-bottom: 30px;
+}
+
+.main-banner{
+    border: 1px solid #FFE5D9 ;
+    background-color: white;
+    padding: 50px 60px;
+    border-radius: 8px;
+   box-shadow: bottom 1px 0px 8px rgba(207, 169, 144, 0.671);
+
+   margin-bottom: 119px;
+  
+   
+}
+
+.main-banner{
+    display: flex;
+    gap: 50px;
+    align-items: column;
+    
+}
+
+.icons-copy{
+    width: 48px;
+    height: 48px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.main-box { background-color: #FFF8F5;
+    border: 1px solid #FFE5D9;
+    border-radius: 6px;
+    padding: 8px 25px;
+    color: #FD6E0A;
+    font-size: 16px;
+    width: 351px;
+    /* height: 87px; */
+    margin-bottom: 16px;
+    justify-content: center;
+    display: flex;
+    align-items: column;
+    
+
+}
+
+.main-conten h1 {
+
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 46px 0;
+    margin-bottom: 13px;
+}
+
+
+.main-conten p ,small {
+
+    font-size: 16.8px;
+   line-height: 30PX;
+    color: #666666;
+    margin-bottom: 13px;
+    display: flex;
+}
+
+
+
+/* card add uxs */
+
+
+.card-head p{
+     font-size: 16px;
+    /* line-height: 25; */
+    font-weight: bold;
+   text-align: center;
+   margin-bottom: 7px;
+  
+
+}
+
+.card-head h1{
+    
+     font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom:10px ;
+    margin-bottom: 30px;
+}
+
+
+/* card logo content */
+.card-banners{
+/* 
+     width: 253px; */
+    height: 400px;
+    background-color: white;
+    padding: 20px 28px;
+    margin-left: 29px;
+   border-radius: 8px;
+    background-size: 77px 84px; 
+    border: 1px solid #FFE5D9 ;
+    margin-bottom: 59px;
+} 
+
+.card-content h2 {
+    margin-top: 20px;
+
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 32 ,0;
+    text-align: center;
+    margin-bottom: 3px;
+  
+}
+
+.card-content p{
+     font-size: 14.8px;
+   color: #666666;
+    line-height: 32 ,0;
+    text-align: center;
+    margin-bottom: 16px;
+
+}
+
+.card-content h3{
+
+    font-size: 14.9px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+
+
+}
+
+.card-content button{
+    
+   background-color: white;
+    border: 2px solid #FD6E0A;
+    border-radius: 6px;
+    padding: 8px 25px;
+    color: #FD6E0A;
+    font-size: 16px;
+   width: 100%;
+   
+}
+
+.card-product{
+    display: flex;
+}
+
+/* spacial menu card... */
+
+.special-content p {
+
+    font-size: 16px;
+    /* line-height: 25; */
+    font-weight: bold;
+   text-align: center;
+   margin-bottom: 7px;
+
+}
+
+.special-content h1 {
+     font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom:10px ;
+    margin-bottom: 30px;
+
+}
+
+/* 
+box content special */
+
+.spacial-imgs{
+    max-width: 344px;
+    border: 1px solid #FFE5D9;
+    border-bottom: none;
+}
+
+.spacial-imgs img{
+    background-position: center;
+    background-image: center;
+}
+
+
+.btn-sin {
+    display: flex;
+    justify-content: end;
+    padding: 30px;
+    
+}
+
+.spacial-menucard{
+
+    max-width: 344px;
+    border: 1px solid #FFE5D9;
+    background-color: white;
+    box-sizing: border-box;
+    padding: 24px;
+   
+
+}
+
+.spacial-menucard h2{ 
+    font-size: 21px;
+    line-height: 34 ,0;
+    margin-bottom: 7px;
+
+
+}
+
+.spacial-menucard p{
+
+    font-size: 15.2 px;
+    line-height: 24.2 ,0;
+    color: #666666;
+    margin-bottom: 8px;
+}
+
+.spacial-menucard ul li {
+    font-size: 14.2px;
+    padding-top: 3.5px;
+    line-height: 23,0;
+    color: #374151;
+    list-style: none;
+}
+
+.hero-special  {
+  
+    
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 19px;
+
+}
+
+.hero-special small {
+    font-size: 18px;
+    width: 50%;
+}
