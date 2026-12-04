@@ -445,7 +445,155 @@ body{
 .all-hero{
     display: flex;
     gap: 30px;
+    margin-bottom: 59px;
 }
 
 
-h1
+
+
+/* table content style */
+
+
+
+.table-head p {
+    
+    font-size: 14.8px;
+   color: #666666;
+    line-height: 32 ,0;
+    text-align: center;
+    margin-bottom: 14px;
+    color: #FD6E0A;
+    font-weight: bold;
+    
+    
+
+}
+
+.table-head h2 {
+     font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom:10px ;
+    margin-bottom: 50px;
+}
+
+
+
+.table-badges{ 
+
+    border-collapse: collapse;
+    border: 1px solid #FFE5D9;
+    background-color: white;
+    padding: 40px;
+   display: flex;
+   flex-direction: column;
+   border-radius: 7px;
+
+
+}
+
+.table-badges h5 {
+
+    color: #FD6E0A;
+    font-size: 22.4px;
+    font-weight: bold;
+
+
+}
+
+
+.table-badges thead tr td{
+    background-color: #FFE5D9;
+    justify-content: start;
+    border-bottom: 2px solid #FD6E0A;
+    font-weight: bold;
+    
+
+
+}
+
+/* used to color table  */
+.komola{
+
+    color: #FD6E0A;
+    font-weight: bold;
+
+}
+
+.bold-head {
+    font-weight: bold;
+    color: #374151;
+}
+
+.color-reed{
+    color: #666666;
+}
+
+.color-quantiyti{
+    color: #374151;
+}
+
+s {
+      color: #a8a4a4;
+
+}
+
+.outline-table {
+
+   background-color: white;
+    border: 3px solid #FD6E0A;
+    border-radius: 6px;
+    padding: 8px 20px;
+    color: #FD6E0A;
+    font-size: 16px; }
+
+
+
+.table-badges td{ 
+    padding: 15px;
+   
+    
+
+    
+}
+
+.hot-style {
+    width: 29;
+    background-color: #FFE5D9;
+    color: red;
+    padding: 5px;
+    font-size: 13px;
+    margin-left: 3px;
+    border-radius: 5px;
+
+}
+
+
+tbody td{
+
+    border-bottom: 1px solid #f8f8f8;
+
+  
+
+
+}
+
+
+.botto-border{
+    border-bottom: none;
+}
+
+
+tfoot td {
+    text-align: center;
+    background-color: #FFF8F5;
+    ;
+    color: #666666;
+}
+
+table{
+    border-collapse: collapse;
+  
+    
+
+}
